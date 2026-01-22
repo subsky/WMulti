@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2192838C-6337-4A24-8F11-84B5DC62A817}</ProjectGuid>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>G3DLite</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CLRSupport>false</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <PlatformToolset>v142</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;F:\Battle.Net\wow\g3dlite\include;$(IncludePath)</IncludePath>
+    <OutDir>$(SolutionDir)..\dep\lib\win32_debug</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(SolutionDir)include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG</PreprocessorDefinitions>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <CompileAsManaged>
+      </CompileAsManaged>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>
+      </PrecompiledHeaderOutputFile>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PreprocessorDefinitions>NOMINMAX;_MBCS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\AABox.cpp" />
+    <ClCompile Include="source\Any.cpp" />
+    <ClCompile Include="source\AnyTableReader.cpp" />
+    <ClCompile Include="source\AreaMemoryManager.cpp" />
+    <ClCompile Include="source\BinaryFormat.cpp" />
+    <ClCompile Include="source\BinaryInput.cpp" />
+    <ClCompile Include="source\BinaryOutput.cpp" />
+    <ClCompile Include="source\Box.cpp" />
+    <ClCompile Include="source\Box2D.cpp" />
+    <ClCompile Include="source\BumpMapPreprocess.cpp" />
+    <ClCompile Include="source\Capsule.cpp" />
+    <ClCompile Include="source\CollisionDetection.cpp" />
+    <ClCompile Include="source\Cone.cpp" />
+    <ClCompile Include="source\constants.cpp" />
+    <ClCompile Include="source\ConvexPolyhedron.cpp" />
+    <ClCompile Include="source\CoordinateFrame.cpp" />
+    <ClCompile Include="source\Crypto.cpp" />
+    <ClCompile Include="source\Crypto_md5.cpp" />
+    <ClCompile Include="source\Cylinder.cpp" />
+    <ClCompile Include="source\debugAssert.cpp" />
+    <ClCompile Include="source\FileSystem.cpp" />
+    <ClCompile Include="source\fileutils.cpp" />
+    <ClCompile Include="source\filter.cpp" />
+    <ClCompile Include="source\format.cpp" />
+    <ClCompile Include="source\g3dfnmatch.cpp" />
+    <ClCompile Include="source\g3dmath.cpp" />
+    <ClCompile Include="source\GThread.cpp" />
+    <ClCompile Include="source\GUniqueID.cpp" />
+    <ClCompile Include="source\Intersect.cpp" />
+    <ClCompile Include="source\license.cpp" />
+    <ClCompile Include="source\Line.cpp" />
+    <ClCompile Include="source\LineSegment.cpp" />
+    <ClCompile Include="source\Log.cpp" />
+    <ClCompile Include="source\Matrix.cpp" />
+    <ClCompile Include="source\Matrix3.cpp" />
+    <ClCompile Include="source\Matrix4.cpp" />
+    <ClCompile Include="source\MemoryManager.cpp" />
+    <ClCompile Include="source\MeshAlg.cpp" />
+    <ClCompile Include="source\MeshAlgAdjacency.cpp" />
+    <ClCompile Include="source\MeshAlgWeld.cpp" />
+    <ClCompile Include="source\MeshBuilder.cpp" />
+    <ClCompile Include="source\NetAddress.cpp" />
+    <ClCompile Include="source\NetworkDevice.cpp" />
+    <ClCompile Include="source\PhysicsFrame.cpp" />
+    <ClCompile Include="source\PhysicsFrameSpline.cpp" />
+    <ClCompile Include="source\Plane.cpp" />
+    <ClCompile Include="source\PrecomputedRandom.cpp" />
+    <ClCompile Include="source\prompt.cpp" />
+    <ClCompile Include="source\Quat.cpp" />
+    <ClCompile Include="source\Random.cpp" />
+    <ClCompile Include="source\Ray.cpp" />
+    <ClCompile Include="source\Rect2D.cpp" />
+    <ClCompile Include="source\RegistryUtil.cpp" />
+    <ClCompile Include="source\Sphere.cpp" />
+    <ClCompile Include="source\SplineBase.cpp" />
+    <ClCompile Include="source\stringutils.cpp" />
+    <ClCompile Include="source\System.cpp" />
+    <ClCompile Include="source\TextInput.cpp" />
+    <ClCompile Include="source\TextOutput.cpp" />
+    <ClCompile Include="source\ThreadSet.cpp" />
+    <ClCompile Include="source\Triangle.cpp" />
+    <ClCompile Include="source\uint128.cpp" />
+    <ClCompile Include="source\UprightFrame.cpp" />
+    <ClCompile Include="source\Vector2.cpp" />
+    <ClCompile Include="source\Vector2int16.cpp" />
+    <ClCompile Include="source\Vector3.cpp" />
+    <ClCompile Include="source\Vector4.cpp" />
+    <ClCompile Include="source\Vector4int8.cpp" />
+    <ClCompile Include="source\Welder.cpp" />
+    <ClCompile Include="source\WinMain.cpp" />
+    <ClCompile Include="source\XML.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

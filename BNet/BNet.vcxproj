@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ERA|Win32">
+      <Configuration>ERA</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ERA|x64">
+      <Configuration>ERA</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="WLK|Win32">
+      <Configuration>WLK</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="WLK|x64">
+      <Configuration>WLK</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{9e057b89-d86b-4a92-a12f-c3556227d733}</ProjectGuid>
+    <RootNamespace>BNet</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)Lib;D:\boost\lib64-msvc-14.2;$(LibraryPath)</LibraryPath>
+    <ExternalIncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);</ExternalIncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)Lib;D:\boost\lib64-msvc-14.2;$(LibraryPath)</LibraryPath>
+    <ExternalIncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);</ExternalIncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)Lib;D:\boost\lib64-msvc-14.3;$(LibraryPath)</LibraryPath>
+    <ExternalIncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);</ExternalIncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;BNET_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;BNET_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;BNET_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;BNET_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;BNET_EXPORTS;_CONSOLE;NOMINMAX;RAPIDJSON_HAS_STDSTRING;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;_NO_ASYNCRTIMP;UNICODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <ShowIncludes>false</ShowIncludes>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)SharedDefinitions;$(ProjectDir);$(ProjectDir)proto;D:\boost</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>protobuf.lib;libssl64MDd.lib;libcrypto64MDd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WLK;_DEBUG;BNET_EXPORTS;_CONSOLE;NOMINMAX;RAPIDJSON_HAS_STDSTRING;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;_NO_ASYNCRTIMP;UNICODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <ShowIncludes>false</ShowIncludes>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)SharedDefinitions;$(ProjectDir);$(ProjectDir)proto;D:\boost</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>protobuf.lib;libssl64MDd.lib;libcrypto64MDd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>ERA;_DEBUG;BNET_EXPORTS;_CONSOLE;NOMINMAX;RAPIDJSON_HAS_STDSTRING;BOOST_CONFIG_SUPPRESS_OUTDATED_MESSAGE;_NO_ASYNCRTIMP;UNICODE;ERA;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <ShowIncludes>false</ShowIncludes>
+      <AdditionalIncludeDirectories>$(SolutionDir)Include;$(SolutionDir)SharedDefinitions;$(ProjectDir);$(ProjectDir)proto;D:\boost</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>protobuf.lib;libssl64MDd.lib;libcrypto64MDd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;BNET_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="BNet.h" />
+    <ClInclude Include="BoostInitial.h" />
+    <ClInclude Include="Cryptography\Authentication\WorldPacketCrypt.h" />
+    <ClInclude Include="Cryptography\OpenSSLCrypto.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="JSON\ProtobufJSON.h" />
+    <ClInclude Include="Library.h" />
+    <ClInclude Include="Log.h" />
+    <ClInclude Include="proto\account_service.pb.h" />
+    <ClInclude Include="proto\account_types.pb.h" />
+    <ClInclude Include="proto\api\client\v1\channel_id.pb.h" />
+    <ClInclude Include="proto\api\client\v2\attribute_types.pb.h" />
+    <ClInclude Include="proto\api\client\v2\report_service.pb.h" />
+    <ClInclude Include="proto\api\client\v2\report_types.pb.h" />
+    <ClInclude Include="proto\attribute_types.pb.h" />
+    <ClInclude Include="proto\authentication_service.pb.h" />
+    <ClInclude Include="proto\challenge_service.pb.h" />
+    <ClInclude Include="proto\channel_types.pb.h" />
+    <ClInclude Include="proto\club_ban.pb.h" />
+    <ClInclude Include="proto\club_core.pb.h" />
+    <ClInclude Include="proto\club_enum.pb.h" />
+    <ClInclude Include="proto\club_invitation.pb.h" />
+    <ClInclude Include="proto\club_member.pb.h" />
+    <ClInclude Include="proto\club_membership_listener.pb.h" />
+    <ClInclude Include="proto\club_membership_service.pb.h" />
+    <ClInclude Include="proto\club_membership_types.pb.h" />
+    <ClInclude Include="proto\club_member_id.pb.h" />
+    <ClInclude Include="proto\club_notification.pb.h" />
+    <ClInclude Include="proto\club_range_set.pb.h" />
+    <ClInclude Include="proto\club_request.pb.h" />
+    <ClInclude Include="proto\club_role.pb.h" />
+    <ClInclude Include="proto\club_stream.pb.h" />
+    <ClInclude Include="proto\club_types.pb.h" />
+    <ClInclude Include="proto\connection_service.pb.h" />
+    <ClInclude Include="proto\content_handle_types.pb.h" />
+    <ClInclude Include="proto\embed_types.pb.h" />
+    <ClInclude Include="proto\entity_types.pb.h" />
+    <ClInclude Include="proto\ets_types.pb.h" />
+    <ClInclude Include="proto\event_view_types.pb.h" />
+    <ClInclude Include="proto\friends_service.pb.h" />
+    <ClInclude Include="proto\friends_types.pb.h" />
+    <ClInclude Include="proto\game_utilities_service.pb.h" />
+    <ClInclude Include="proto\game_utilities_types.pb.h" />
+    <ClInclude Include="proto\global_extensions\field_options.pb.h" />
+    <ClInclude Include="proto\global_extensions\message_options.pb.h" />
+    <ClInclude Include="proto\global_extensions\method_options.pb.h" />
+    <ClInclude Include="proto\global_extensions\range.pb.h" />
+    <ClInclude Include="proto\global_extensions\service_options.pb.h" />
+    <ClInclude Include="proto\invitation_types.pb.h" />
+    <ClInclude Include="proto\Login\Login.pb.h" />
+    <ClInclude Include="proto\message_types.pb.h" />
+    <ClInclude Include="proto\notification_types.pb.h" />
+    <ClInclude Include="proto\presence_listener.pb.h" />
+    <ClInclude Include="proto\presence_service.pb.h" />
+    <ClInclude Include="proto\presence_types.pb.h" />
+    <ClInclude Include="proto\profanity_filter_config.pb.h" />
+    <ClInclude Include="proto\RealmList\RealmList.pb.h" />
+    <ClInclude Include="proto\report_service.pb.h" />
+    <ClInclude Include="proto\report_types.pb.h" />
+    <ClInclude Include="proto\resource_service.pb.h" />
+    <ClInclude Include="proto\role_types.pb.h" />
+    <ClInclude Include="proto\rpc_config.pb.h" />
+    <ClInclude Include="proto\rpc_types.pb.h" />
+    <ClInclude Include="proto\user_manager_service.pb.h" />
+    <ClInclude Include="proto\user_manager_types.pb.h" />
+    <ClInclude Include="proto\voice_types.pb.h" />
+    <ClInclude Include="services\AccountService.h" />
+    <ClInclude Include="services\AuthenticationListener.h" />
+    <ClInclude Include="services\AuthenticationService.h" />
+    <ClInclude Include="services\ChallengeService.h" />
+    <ClInclude Include="services\ConnectionService.h" />
+    <ClInclude Include="services\GameUtilitiesService.h" />
+    <ClInclude Include="services\Service.h" />
+    <ClInclude Include="services\ServiceDispatcher.h" />
+    <ClInclude Include="Session.h" />
+    <ClInclude Include="TickThread.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BNet.cpp" />
+    <ClCompile Include="BoostInitial.cpp" />
+    <ClCompile Include="Cryptography\AES.cpp" />
+    <ClCompile Include="Cryptography\ARC4.cpp" />
+    <ClCompile Include="Cryptography\Authentication\WorldPacketCrypt.cpp" />
+    <ClCompile Include="Cryptography\BigNumber.cpp" />
+    <ClCompile Include="Cryptography\HmacHash.cpp" />
+    <ClCompile Include="Cryptography\OpenSSLCrypto.cpp" />
+    <ClCompile Include="Cryptography\RSA.cpp" />
+    <ClCompile Include="Cryptography\SHA1.cpp" />
+    <ClCompile Include="Cryptography\SHA256.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="Factory.cc" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="JSON\ProtobufJSON.cpp" />
+    <ClCompile Include="Library.cpp" />
+    <ClCompile Include="net\Errors.cpp" />
+    <ClCompile Include="Opcodes.cpp" />
+    <ClCompile Include="proto\account_service.pb.cc" />
+    <ClCompile Include="proto\account_types.pb.cc" />
+    <ClCompile Include="proto\api\client\v1\channel_id.pb.cc">
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)api/client/v1/channel_id.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">$(IntDir)api/client/v1/channel_id.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">$(IntDir)api/client/v1/channel_id.pb.cc.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v2\attribute_types.pb.cc">
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)/api/client/v2/attribute_types.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">$(IntDir)/api/client/v2/attribute_types.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">$(IntDir)/api/client/v2/attribute_types.pb.cc.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v2\report_service.pb.cc">
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)/api/client/v1/report_service.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">$(IntDir)/api/client/v1/report_service.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">$(IntDir)/api/client/v1/report_service.pb.cc.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v2\report_types.pb.cc">
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)/api/client/v1/report_types.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">$(IntDir)/api/client/v1/report_types.pb.cc.obj</ObjectFileName>
+      <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">$(IntDir)/api/client/v1/report_types.pb.cc.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="proto\attribute_types.pb.cc" />
+    <ClCompile Include="proto\authentication_service.pb.cc" />
+    <ClCompile Include="proto\challenge_service.pb.cc" />
+    <ClCompile Include="proto\channel_types.pb.cc" />
+    <ClCompile Include="proto\club_ban.pb.cc" />
+    <ClCompile Include="proto\club_core.pb.cc" />
+    <ClCompile Include="proto\club_enum.pb.cc" />
+    <ClCompile Include="proto\club_invitation.pb.cc" />
+    <ClCompile Include="proto\club_member.pb.cc" />
+    <ClCompile Include="proto\club_membership_listener.pb.cc" />
+    <ClCompile Include="proto\club_membership_service.pb.cc" />
+    <ClCompile Include="proto\club_membership_types.pb.cc" />
+    <ClCompile Include="proto\club_member_id.pb.cc" />
+    <ClCompile Include="proto\club_notification.pb.cc" />
+    <ClCompile Include="proto\club_range_set.pb.cc" />
+    <ClCompile Include="proto\club_request.pb.cc" />
+    <ClCompile Include="proto\club_role.pb.cc" />
+    <ClCompile Include="proto\club_stream.pb.cc" />
+    <ClCompile Include="proto\club_types.pb.cc" />
+    <ClCompile Include="proto\connection_service.pb.cc" />
+    <ClCompile Include="proto\content_handle_types.pb.cc" />
+    <ClCompile Include="proto\embed_types.pb.cc" />
+    <ClCompile Include="proto\entity_types.pb.cc" />
+    <ClCompile Include="proto\ets_types.pb.cc" />
+    <ClCompile Include="proto\event_view_types.pb.cc" />
+    <ClCompile Include="proto\friends_service.pb.cc" />
+    <ClCompile Include="proto\friends_types.pb.cc" />
+    <ClCompile Include="proto\game_utilities_service.pb.cc" />
+    <ClCompile Include="proto\game_utilities_types.pb.cc" />
+    <ClCompile Include="proto\global_extensions\field_options.pb.cc" />
+    <ClCompile Include="proto\global_extensions\message_options.pb.cc" />
+    <ClCompile Include="proto\global_extensions\method_options.pb.cc" />
+    <ClCompile Include="proto\global_extensions\range.pb.cc" />
+    <ClCompile Include="proto\global_extensions\service_options.pb.cc" />
+    <ClCompile Include="proto\invitation_types.pb.cc" />
+    <ClCompile Include="proto\Login\Login.pb.cc" />
+    <ClCompile Include="proto\message_types.pb.cc" />
+    <ClCompile Include="proto\notification_types.pb.cc" />
+    <ClCompile Include="proto\presence_listener.pb.cc" />
+    <ClCompile Include="proto\presence_service.pb.cc" />
+    <ClCompile Include="proto\presence_types.pb.cc" />
+    <ClCompile Include="proto\profanity_filter_config.pb.cc" />
+    <ClCompile Include="proto\RealmList\RealmList.pb.cc" />
+    <ClCompile Include="proto\report_service.pb.cc" />
+    <ClCompile Include="proto\report_types.pb.cc" />
+    <ClCompile Include="proto\resource_service.pb.cc" />
+    <ClCompile Include="proto\role_types.pb.cc" />
+    <ClCompile Include="proto\rpc_config.pb.cc" />
+    <ClCompile Include="proto\rpc_types.pb.cc" />
+    <ClCompile Include="proto\user_manager_service.pb.cc" />
+    <ClCompile Include="proto\user_manager_types.pb.cc" />
+    <ClCompile Include="proto\voice_types.pb.cc" />
+    <ClCompile Include="services\AccountService.cpp" />
+    <ClCompile Include="services\AuthenticationListener.cpp" />
+    <ClCompile Include="services\AuthenticationService.cpp" />
+    <ClCompile Include="services\ChallengeService.cpp" />
+    <ClCompile Include="services\ConnectionService.cpp" />
+    <ClCompile Include="services\GameUtilitiesService.cpp" />
+    <ClCompile Include="services\ServiceDispatcher.cpp" />
+    <ClCompile Include="Session.cpp" />
+    <ClCompile Include="TickThread.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="proto\RealmList\RealmList.proto" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

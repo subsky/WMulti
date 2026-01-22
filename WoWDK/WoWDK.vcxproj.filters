@@ -1,0 +1,585 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="VMap">
+      <UniqueIdentifier>{d0d5b9d8-feec-410f-882e-88f59a1a945e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G3DLite">
+      <UniqueIdentifier>{a613020c-77e1-4823-8cb4-3731b3498c78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Detour">
+      <UniqueIdentifier>{faf0bc73-3138-4387-9c82-33bcaa2592c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Packets">
+      <UniqueIdentifier>{e4b76765-aad4-4ed9-ab7b-1b573ef55d56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataStores">
+      <UniqueIdentifier>{1f288c1c-0e76-484a-a0ee-10c718a4f6dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SharedIncludes">
+      <UniqueIdentifier>{4065f8b2-4234-46f3-8fec-abfb8d19ad03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Path">
+      <UniqueIdentifier>{9c798b8b-0308-465d-b322-193e304ca6b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Updates">
+      <UniqueIdentifier>{06c8a96d-7c8e-4500-ba10-3860f4151d26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MPQ">
+      <UniqueIdentifier>{1666b718-56db-45e2-857a-ef3b8195a30b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ActionState.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Config.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Object.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WoWDK.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\MapMgr.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Tools.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="Movement.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\VMap\MapTree.cpp">
+      <Filter>VMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\VMap\ModelInstance.cpp">
+      <Filter>VMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\VMap\VMapFactory.cpp">
+      <Filter>VMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\VMap\VMapManager2.cpp">
+      <Filter>VMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\VMap\WorldModel.cpp">
+      <Filter>VMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Detour\DetourAlloc.cpp">
+      <Filter>Detour</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Detour\DetourCommon.cpp">
+      <Filter>Detour</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Detour\DetourNavMesh.cpp">
+      <Filter>Detour</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Detour\DetourNavMeshBuilder.cpp">
+      <Filter>Detour</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Detour\DetourNavMeshQuery.cpp">
+      <Filter>Detour</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\Detour\DetourNode.cpp">
+      <Filter>Detour</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\PathGenerator.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\VMap\BoundingIntervalHierarchy.cpp">
+      <Filter>VMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\LootMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\SpellMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\Combat.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\MailMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\NPC.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\GroupMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\World.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\Corpse.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DB2FileLoader.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DBCFileLoader.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DBStore.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\WDTFile.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\StepPathGenerator.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\LfgMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\QuestMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\Trade.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\GuildMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\PetMgr.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Updates\Position.cpp">
+      <Filter>Updates</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DB2Store.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DB2Meta.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DB2DatabaseLoader.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DB2FileSystemSource.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="Errors.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MPQ.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\DB2MPQSource.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="NPCInfo.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStores\TargetInfo.cpp">
+      <Filter>DataStores</Filter>
+    </ClCompile>
+    <ClCompile Include="Transport.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WeaponMaster.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Profession.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\Taxi.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="MonsterGrid.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\FleePathGenerator.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="Path\SafePathGenerator.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="LogReader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Updates\UpdateData.cpp">
+      <Filter>Updates</Filter>
+    </ClCompile>
+    <ClCompile Include="Updates\UpdateFields.cpp">
+      <Filter>Updates</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\Auction.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+    <ClCompile Include="Packets\Chat.cpp">
+      <Filter>Packets</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Action.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ActionState.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Config.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Fight.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MessageHandler.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Misc.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Object.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Tools.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="Movement.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\IVMapManager.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\MapTree.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\ModelInstance.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\VMapDefinitions.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\VMapFactory.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\VMapManager2.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\VMapTools.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\WorldModel.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourAlloc.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourAssert.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourCommon.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourNavMesh.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourNavMeshBuilder.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourNavMeshQuery.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourNode.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\MapMgr.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\Detour\DetourStatus.h">
+      <Filter>Detour</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\PathGenerator.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\BoundingIntervalHierarchy.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\LootMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\SpellMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\Combat.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\MailMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\NPC.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\GroupMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\World.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\Corpse.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2FileLoader.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DBCFileLoader.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DBCStore.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DBStore.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2fmt.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\WDTFile.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\StepPathGenerator.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\LfgMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\QuestMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\Trade.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\BNetFactory.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\ByteBuffer.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\DB2Structure.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\DBCEnums.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\DBCStructure.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\Group.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\Hard_Address.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IBNet.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IBotConfig.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IBotListener.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IGame.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IGameLog.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IGamePlay.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\ItemDefinitions.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\ITickGenerator.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\IWoWDKClient.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\Log.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\Mail.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\MPQ.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\Opcodes.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\PlayerInfo.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\SharedDefines.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\Spell.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\UpdateFields.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\WoWDK.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="AssistModule.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\GuildMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\PetMgr.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\VMap\VMapDefine.h">
+      <Filter>VMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates\Position.h">
+      <Filter>Updates</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2Store.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2Meta.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2DatabaseLoader.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DBStorageIterator.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2FileSystemSource.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="MPQ\CascLib.h">
+      <Filter>MPQ</Filter>
+    </ClInclude>
+    <ClInclude Include="MPQ\CascPort.h">
+      <Filter>MPQ</Filter>
+    </ClInclude>
+    <ClInclude Include="MPQ\StormLib.h">
+      <Filter>MPQ</Filter>
+    </ClInclude>
+    <ClInclude Include="MPQ\StormPort.h">
+      <Filter>MPQ</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2MPQSource.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2Metadata.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="NPCInfo.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\TargetInfo.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="Transport.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="WeaponMaster.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Profession.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\Taxi.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="MonsterGrid.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\FleePathGenerator.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="Path\SafePathGenerator.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="LogReader.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates\EnumFlag.h">
+      <Filter>Updates</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates\UpdateData.h">
+      <Filter>Updates</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates\UpdateField.h">
+      <Filter>Updates</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates\UpdateFields.h">
+      <Filter>Updates</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates\UpdateMask.h">
+      <Filter>Updates</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStores\DB2LoadInfo.h">
+      <Filter>DataStores</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\Auction.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SharedDefinitions\PacketUtilities.h">
+      <Filter>SharedIncludes</Filter>
+    </ClInclude>
+    <ClInclude Include="Packets\Chat.h">
+      <Filter>Packets</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

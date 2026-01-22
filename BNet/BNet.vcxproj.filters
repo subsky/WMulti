@@ -1,0 +1,548 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="net">
+      <UniqueIdentifier>{95e9b166-8e11-45c1-89ef-4f55f819c6c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="service">
+      <UniqueIdentifier>{836f0877-9208-4b63-b490-534d6eb81f34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto">
+      <UniqueIdentifier>{2d0db034-548f-4cd9-8700-9db9216d72cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\api">
+      <UniqueIdentifier>{efd97363-4959-44a9-b44c-48f668405565}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\api\client">
+      <UniqueIdentifier>{dfe922e8-41f5-41ff-9ceb-9272ca51804c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\api\client\v1">
+      <UniqueIdentifier>{32a17bcf-e700-46f1-a08a-680e8161c0ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\api\client\v2">
+      <UniqueIdentifier>{ac84290a-9632-4675-9a3b-554c3d460014}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\global_extensions">
+      <UniqueIdentifier>{525570c2-1422-4ada-ad35-726f22e90693}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\RealmList">
+      <UniqueIdentifier>{d449192b-5ebc-477b-8b9e-e8c2f20ed630}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Cryptography">
+      <UniqueIdentifier>{242419bf-3929-4fb3-a613-0930a82dd687}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Cryptography\Authentication">
+      <UniqueIdentifier>{36239b21-75cc-4882-920a-319579e2f230}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JSON">
+      <UniqueIdentifier>{211648aa-f5b8-4538-b766-c99f17e279af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto\Login">
+      <UniqueIdentifier>{af3331d4-0c10-476b-a5ad-06f4f0f5828c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="services\AccountService.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="services\AuthenticationService.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="services\ChallengeService.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="services\ConnectionService.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="services\GameUtilitiesService.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="services\Service.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="services\ServiceDispatcher.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="Log.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\account_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\account_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\attribute_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\authentication_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\challenge_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\channel_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_ban.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_core.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_enum.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_invitation.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_member.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_member_id.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_membership_listener.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_membership_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_membership_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_notification.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_range_set.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_request.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_role.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_stream.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\club_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\connection_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\content_handle_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\embed_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\entity_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\ets_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\event_view_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\friends_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\friends_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\game_utilities_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\game_utilities_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\invitation_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\message_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\notification_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\presence_listener.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\presence_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\presence_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\profanity_filter_config.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\report_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\report_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\resource_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\role_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\rpc_config.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\rpc_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\user_manager_service.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\user_manager_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\voice_types.pb.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\api\client\v1\channel_id.pb.h">
+      <Filter>proto\api\client\v1</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\api\client\v2\attribute_types.pb.h">
+      <Filter>proto\api\client\v2</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\api\client\v2\report_service.pb.h">
+      <Filter>proto\api\client\v2</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\api\client\v2\report_types.pb.h">
+      <Filter>proto\api\client\v2</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\global_extensions\field_options.pb.h">
+      <Filter>proto\global_extensions</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\global_extensions\message_options.pb.h">
+      <Filter>proto\global_extensions</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\global_extensions\method_options.pb.h">
+      <Filter>proto\global_extensions</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\global_extensions\range.pb.h">
+      <Filter>proto\global_extensions</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\global_extensions\service_options.pb.h">
+      <Filter>proto\global_extensions</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\RealmList\RealmList.pb.h">
+      <Filter>proto\RealmList</Filter>
+    </ClInclude>
+    <ClInclude Include="Cryptography\OpenSSLCrypto.h">
+      <Filter>Cryptography</Filter>
+    </ClInclude>
+    <ClInclude Include="Cryptography\Authentication\WorldPacketCrypt.h">
+      <Filter>Cryptography\Authentication</Filter>
+    </ClInclude>
+    <ClInclude Include="JSON\ProtobufJSON.h">
+      <Filter>JSON</Filter>
+    </ClInclude>
+    <ClInclude Include="services\AuthenticationListener.h">
+      <Filter>service</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\Login\Login.pb.h">
+      <Filter>proto\Login</Filter>
+    </ClInclude>
+    <ClInclude Include="BNet.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Session.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Library.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TickThread.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BoostInitial.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="services\AccountService.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="services\AuthenticationService.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="services\ChallengeService.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="services\ConnectionService.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="services\GameUtilitiesService.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="services\ServiceDispatcher.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\account_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\account_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\attribute_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\authentication_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\challenge_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\channel_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_ban.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_core.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_enum.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_invitation.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_member.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_member_id.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_membership_listener.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_membership_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_membership_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_notification.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_range_set.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_request.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_role.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_stream.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\club_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\connection_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\content_handle_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\embed_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\entity_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\ets_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\event_view_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\friends_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\friends_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\game_utilities_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\game_utilities_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\invitation_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\message_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\notification_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\presence_listener.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\presence_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\presence_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\profanity_filter_config.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\report_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\report_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\resource_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\role_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\rpc_config.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\rpc_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\user_manager_service.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\user_manager_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\voice_types.pb.cc">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v1\channel_id.pb.cc">
+      <Filter>proto\api\client\v1</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v2\attribute_types.pb.cc">
+      <Filter>proto\api\client\v2</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v2\report_service.pb.cc">
+      <Filter>proto\api\client\v2</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\api\client\v2\report_types.pb.cc">
+      <Filter>proto\api\client\v2</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\global_extensions\field_options.pb.cc">
+      <Filter>proto\global_extensions</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\global_extensions\message_options.pb.cc">
+      <Filter>proto\global_extensions</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\global_extensions\method_options.pb.cc">
+      <Filter>proto\global_extensions</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\global_extensions\range.pb.cc">
+      <Filter>proto\global_extensions</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\global_extensions\service_options.pb.cc">
+      <Filter>proto\global_extensions</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\RealmList\RealmList.pb.cc">
+      <Filter>proto\RealmList</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\AES.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\ARC4.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\BigNumber.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\HmacHash.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\OpenSSLCrypto.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\RSA.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\SHA1.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\SHA256.cpp">
+      <Filter>Cryptography</Filter>
+    </ClCompile>
+    <ClCompile Include="Cryptography\Authentication\WorldPacketCrypt.cpp">
+      <Filter>Cryptography\Authentication</Filter>
+    </ClCompile>
+    <ClCompile Include="JSON\ProtobufJSON.cpp">
+      <Filter>JSON</Filter>
+    </ClCompile>
+    <ClCompile Include="services\AuthenticationListener.cpp">
+      <Filter>service</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\Login\Login.pb.cc">
+      <Filter>proto\Login</Filter>
+    </ClCompile>
+    <ClCompile Include="BNet.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="net\Errors.cpp">
+      <Filter>net</Filter>
+    </ClCompile>
+    <ClCompile Include="Factory.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Session.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Library.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="TickThread.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Opcodes.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BoostInitial.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="proto\RealmList\RealmList.proto">
+      <Filter>proto\RealmList</Filter>
+    </None>
+  </ItemGroup>
+</Project>

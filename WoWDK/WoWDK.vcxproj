@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ERA|Win32">
+      <Configuration>ERA</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ERA|x64">
+      <Configuration>ERA</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="WLK|Win32">
+      <Configuration>WLK</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="WLK|x64">
+      <Configuration>WLK</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{5C53E8EA-7D8B-4C75-A19F-BEA7B65B2233}</ProjectGuid>
+    <RootNamespace>WoWDK</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'" Label="Configuration">
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'" Label="Configuration">
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30128.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">d:/WMulti</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">d:/WMulti</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">d:/WMulti</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(Configuration)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">$(Configuration)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">$(Configuration)\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</LinkIncremental>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">true</LinkIncremental>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">true</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(Configuration)\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</LinkIncremental>
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'" />
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'" />
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(SolutionDir)SharedDefinitions;$(SolutionDir)dep\include\g3dlite;$(SolutionDir)dep\include\zlib;$(IncludePath)</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">$(SolutionDir)SharedDefinitions;$(SolutionDir)dep\include\g3dlite;$(SolutionDir)dep\include\zlib;$(IncludePath)</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">$(SolutionDir)SharedDefinitions;$(SolutionDir)dep\include\g3dlite;$(SolutionDir)dep\include\zlib;$(IncludePath)</IncludePath>
+    <ReferencePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(SolutionDir)dep\lib\win32_debug</ReferencePath>
+    <ReferencePath Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(SolutionDir)dep\lib\win32_debug</ReferencePath>
+    <ReferencePath Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(SolutionDir)dep\lib\win32_debug</ReferencePath>
+    <SourcePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(VCInstallDir)atlmfc\src\mfc;$(VCInstallDir)atlmfc\src\mfcm;$(VCInstallDir)atlmfc\src\atl;$(VCInstallDir)crt\src;F:\Wow\WMulti\dep\src\g3dlite;$(SourcePath)</SourcePath>
+    <SourcePath Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">$(VCInstallDir)atlmfc\src\mfc;$(VCInstallDir)atlmfc\src\mfcm;$(VCInstallDir)atlmfc\src\atl;$(VCInstallDir)crt\src;F:\Wow\WMulti\dep\src\g3dlite;$(SourcePath)</SourcePath>
+    <SourcePath Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">$(VCInstallDir)atlmfc\src\mfc;$(VCInstallDir)atlmfc\src\mfcm;$(VCInstallDir)atlmfc\src\atl;$(VCInstallDir)crt\src;F:\Wow\WMulti\dep\src\g3dlite;$(SourcePath)</SourcePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(SolutionDir)dep\lib\win32_debug\;$(LibraryPath)</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(SolutionDir)dep\lib\win32_debug\;$(LibraryPath)</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">$(VC_LibraryPath_x86);$(WindowsSDK_LibraryPath_x86);$(SolutionDir)dep\lib\win32_debug\;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>D:\boost\lib64-msvc-14.3;$(SolutionDir)$(Platform)\$(Configuration)\;$(SolutionDir)Lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>D:\boost\lib64-msvc-14.3;$(SolutionDir)$(Platform)\$(Configuration)\;$(SolutionDir)Lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath)</IncludePath>
+    <LibraryPath>D:\boost\lib64-msvc-14.3;$(SolutionDir)$(Platform)\$(Configuration)\;$(SolutionDir)Lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>DT_POLYREF64;VMAP_DEBUG;WIN32;_DEBUG;WOWDK_EXPORTS;UNICODE</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <BrowseInformation>true</BrowseInformation>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <IgnoreSpecificDefaultLibraries>
+      </IgnoreSpecificDefaultLibraries>
+      <IgnoreAllDefaultLibraries>
+      </IgnoreAllDefaultLibraries>
+      <AdditionalLibraryDirectories>$(SolutionDir)dep\lib\win32_debug</AdditionalLibraryDirectories>
+      <AdditionalDependencies />
+    </Link>
+    <Bscmake>
+      <PreserveSbr>true</PreserveSbr>
+    </Bscmake>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='WLK|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>DT_POLYREF64;VMAP_DEBUG;WIN32;_DEBUG;WOWDK_EXPORTS;UNICODE</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <BrowseInformation>true</BrowseInformation>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <IgnoreSpecificDefaultLibraries>
+      </IgnoreSpecificDefaultLibraries>
+      <IgnoreAllDefaultLibraries>
+      </IgnoreAllDefaultLibraries>
+      <AdditionalLibraryDirectories>$(SolutionDir)dep\lib\win32_debug</AdditionalLibraryDirectories>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Link>
+    <Bscmake>
+      <PreserveSbr>true</PreserveSbr>
+    </Bscmake>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ERA|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>DT_POLYREF64;VMAP_DEBUG;WIN32;_DEBUG;WOWDK_EXPORTS;UNICODE</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <BrowseInformation>true</BrowseInformation>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <IgnoreSpecificDefaultLibraries>
+      </IgnoreSpecificDefaultLibraries>
+      <IgnoreAllDefaultLibraries>
+      </IgnoreAllDefaultLibraries>
+      <AdditionalLibraryDirectories>$(SolutionDir)dep\lib\win32_debug</AdditionalLibraryDirectories>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Link>
+    <Bscmake>
+      <PreserveSbr>true</PreserveSbr>
+    </Bscmake>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;WOWDK_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeaderFile />
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <ShowIncludes>false</ShowIncludes>
+      <PreprocessorDefinitions>_WINDLL;_DEBUG;UNICODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Optimization>Disabled</Optimization>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <AdditionalIncludeDirectories>D:\boost;$(SolutionDir)SharedDefinitions;$(SolutionDir)include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='WLK|x64'">
+    <ClCompile>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <ShowIncludes>false</ShowIncludes>
+      <PreprocessorDefinitions>WLK;_WINDLL;_DEBUG;UNICODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Optimization>Disabled</Optimization>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <AdditionalIncludeDirectories>D:\boost;$(SolutionDir)SharedDefinitions;$(SolutionDir)include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ERA|x64'">
+    <ClCompile>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <ShowIncludes>false</ShowIncludes>
+      <PreprocessorDefinitions>ERA;_WINDLL;_DEBUG;UNICODE;ERA;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Optimization>Disabled</Optimization>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <AdditionalIncludeDirectories>D:\boost;$(SolutionDir)SharedDefinitions;$(SolutionDir)include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ActionState.cpp" />
+    <ClCompile Include="Config.cpp" />
+    <ClCompile Include="DataStores\DB2DatabaseLoader.cpp" />
+    <ClCompile Include="DataStores\DB2FileLoader.cpp" />
+    <ClCompile Include="DataStores\DB2FileSystemSource.cpp" />
+    <ClCompile Include="DataStores\DB2Meta.cpp" />
+    <ClCompile Include="DataStores\DB2MPQSource.cpp" />
+    <ClCompile Include="DataStores\DB2Store.cpp" />
+    <ClCompile Include="DataStores\DBCFileLoader.cpp" />
+    <ClCompile Include="DataStores\DBStore.cpp" />
+    <ClCompile Include="DataStores\TargetInfo.cpp" />
+    <ClCompile Include="Errors.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="ItemManager.cpp" />
+    <ClCompile Include="LogReader.cpp" />
+    <ClCompile Include="MonsterGrid.cpp" />
+    <ClCompile Include="Movement.cpp" />
+    <ClCompile Include="MPQ.cpp" />
+    <ClCompile Include="NPCInfo.cpp" />
+    <ClCompile Include="Object.cpp" />
+    <ClCompile Include="ObjectManager.cpp" />
+    <ClCompile Include="Packets\Auction.cpp" />
+    <ClCompile Include="Packets\Chat.cpp" />
+    <ClCompile Include="Packets\Combat.cpp" />
+    <ClCompile Include="Packets\Corpse.cpp" />
+    <ClCompile Include="Packets\GroupMgr.cpp" />
+    <ClCompile Include="Packets\GuildMgr.cpp" />
+    <ClCompile Include="Packets\LfgMgr.cpp" />
+    <ClCompile Include="Packets\LootMgr.cpp" />
+    <ClCompile Include="Packets\MailMgr.cpp" />
+    <ClCompile Include="Packets\NPC.cpp" />
+    <ClCompile Include="Packets\PetMgr.cpp" />
+    <ClCompile Include="Packets\QuestMgr.cpp" />
+    <ClCompile Include="Packets\SpellMgr.cpp" />
+    <ClCompile Include="Packets\Taxi.cpp" />
+    <ClCompile Include="Packets\Trade.cpp" />
+    <ClCompile Include="Packets\World.cpp" />
+    <ClCompile Include="Path\Detour\DetourAlloc.cpp" />
+    <ClCompile Include="Path\Detour\DetourCommon.cpp" />
+    <ClCompile Include="Path\Detour\DetourNavMesh.cpp" />
+    <ClCompile Include="Path\Detour\DetourNavMeshBuilder.cpp" />
+    <ClCompile Include="Path\Detour\DetourNavMeshQuery.cpp" />
+    <ClCompile Include="Path\Detour\DetourNode.cpp" />
+    <ClCompile Include="Path\FleePathGenerator.cpp" />
+    <ClCompile Include="Path\PathGenerator.cpp" />
+    <ClCompile Include="Path\SafePathGenerator.cpp" />
+    <ClCompile Include="Path\StepPathGenerator.cpp" />
+    <ClCompile Include="Path\VMap\BoundingIntervalHierarchy.cpp" />
+    <ClCompile Include="Path\VMap\MapTree.cpp" />
+    <ClCompile Include="Path\VMap\ModelInstance.cpp" />
+    <ClCompile Include="Path\VMap\VMapFactory.cpp" />
+    <ClCompile Include="Path\VMap\VMapManager2.cpp" />
+    <ClCompile Include="Path\VMap\WorldModel.cpp" />
+    <ClCompile Include="Path\WDTFile.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="Profession.cpp" />
+    <ClCompile Include="StdAfx.cpp" />
+    <ClCompile Include="Transport.cpp" />
+    <ClCompile Include="Updates\Position.cpp" />
+    <ClCompile Include="Updates\UpdateData.cpp" />
+    <ClCompile Include="Updates\UpdateFields.cpp" />
+    <ClCompile Include="WeaponMaster.cpp" />
+    <ClCompile Include="WoWDK.cpp" />
+    <ClCompile Include="Path\MapMgr.cpp" />
+    <ClCompile Include="Path\Tools.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\SharedDefinitions\BNetFactory.h" />
+    <ClInclude Include="..\SharedDefinitions\ByteBuffer.h" />
+    <ClInclude Include="..\SharedDefinitions\DB2Structure.h" />
+    <ClInclude Include="..\SharedDefinitions\DBCEnums.h" />
+    <ClInclude Include="..\SharedDefinitions\DBCStructure.h" />
+    <ClInclude Include="..\SharedDefinitions\Group.h" />
+    <ClInclude Include="..\SharedDefinitions\Hard_Address.h" />
+    <ClInclude Include="..\SharedDefinitions\IBNet.h" />
+    <ClInclude Include="..\SharedDefinitions\IBotConfig.h" />
+    <ClInclude Include="..\SharedDefinitions\IBotListener.h" />
+    <ClInclude Include="..\SharedDefinitions\IGame.h" />
+    <ClInclude Include="..\SharedDefinitions\IGameLog.h" />
+    <ClInclude Include="..\SharedDefinitions\IGamePlay.h" />
+    <ClInclude Include="..\SharedDefinitions\ItemDefinitions.h" />
+    <ClInclude Include="..\SharedDefinitions\ITickGenerator.h" />
+    <ClInclude Include="..\SharedDefinitions\IWoWDKClient.h" />
+    <ClInclude Include="..\SharedDefinitions\Log.h" />
+    <ClInclude Include="..\SharedDefinitions\Mail.h" />
+    <ClInclude Include="..\SharedDefinitions\MPQ.h" />
+    <ClInclude Include="..\SharedDefinitions\Opcodes.h" />
+    <ClInclude Include="..\SharedDefinitions\PacketUtilities.h" />
+    <ClInclude Include="..\SharedDefinitions\PlayerInfo.h" />
+    <ClInclude Include="..\SharedDefinitions\SharedDefines.h" />
+    <ClInclude Include="..\SharedDefinitions\Spell.h" />
+    <ClInclude Include="..\SharedDefinitions\UpdateFields.h" />
+    <ClInclude Include="..\SharedDefinitions\WoWDK.h" />
+    <ClInclude Include="Action.h" />
+    <ClInclude Include="ActionState.h" />
+    <ClInclude Include="AssistModule.h" />
+    <ClInclude Include="Config.h" />
+    <ClInclude Include="DataStores\DB2DatabaseLoader.h" />
+    <ClInclude Include="DataStores\DB2FileLoader.h" />
+    <ClInclude Include="DataStores\DB2FileSystemSource.h" />
+    <ClInclude Include="DataStores\DB2fmt.h" />
+    <ClInclude Include="DataStores\DB2LoadInfo.h" />
+    <ClInclude Include="DataStores\DB2Meta.h" />
+    <ClInclude Include="DataStores\DB2Metadata.h" />
+    <ClInclude Include="DataStores\DB2MPQSource.h" />
+    <ClInclude Include="DataStores\DB2Store.h" />
+    <ClInclude Include="DataStores\DBCFileLoader.h" />
+    <ClInclude Include="DataStores\DBCStore.h" />
+    <ClInclude Include="DataStores\DBStorageIterator.h" />
+    <ClInclude Include="DataStores\DBStore.h" />
+    <ClInclude Include="DataStores\TargetInfo.h" />
+    <ClInclude Include="Fight.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="ItemManager.h" />
+    <ClInclude Include="LogReader.h" />
+    <ClInclude Include="MessageHandler.h" />
+    <ClInclude Include="Misc.h" />
+    <ClInclude Include="MonsterGrid.h" />
+    <ClInclude Include="Movement.h" />
+    <ClInclude Include="MPQ\CascLib.h" />
+    <ClInclude Include="MPQ\CascPort.h" />
+    <ClInclude Include="MPQ\StormLib.h" />
+    <ClInclude Include="MPQ\StormPort.h" />
+    <ClInclude Include="NPCInfo.h" />
+    <ClInclude Include="Object.h" />
+    <ClInclude Include="ObjectManager.h" />
+    <ClInclude Include="Packets\Auction.h" />
+    <ClInclude Include="Packets\Chat.h" />
+    <ClInclude Include="Packets\Combat.h" />
+    <ClInclude Include="Packets\Corpse.h" />
+    <ClInclude Include="Packets\GroupMgr.h" />
+    <ClInclude Include="Packets\GuildMgr.h" />
+    <ClInclude Include="Packets\LfgMgr.h" />
+    <ClInclude Include="Packets\LootMgr.h" />
+    <ClInclude Include="Packets\MailMgr.h" />
+    <ClInclude Include="Packets\NPC.h" />
+    <ClInclude Include="Packets\PetMgr.h" />
+    <ClInclude Include="Packets\QuestMgr.h" />
+    <ClInclude Include="Packets\SpellMgr.h" />
+    <ClInclude Include="Packets\Taxi.h" />
+    <ClInclude Include="Packets\Trade.h" />
+    <ClInclude Include="Packets\World.h" />
+    <ClInclude Include="Path\Detour\DetourAlloc.h" />
+    <ClInclude Include="Path\Detour\DetourAssert.h" />
+    <ClInclude Include="Path\Detour\DetourCommon.h" />
+    <ClInclude Include="Path\Detour\DetourNavMesh.h" />
+    <ClInclude Include="Path\Detour\DetourNavMeshBuilder.h" />
+    <ClInclude Include="Path\Detour\DetourNavMeshQuery.h" />
+    <ClInclude Include="Path\Detour\DetourNode.h" />
+    <ClInclude Include="Path\Detour\DetourStatus.h" />
+    <ClInclude Include="Path\FleePathGenerator.h" />
+    <ClInclude Include="Path\MapMgr.h" />
+    <ClInclude Include="Path\PathGenerator.h" />
+    <ClInclude Include="Path\SafePathGenerator.h" />
+    <ClInclude Include="Path\StepPathGenerator.h" />
+    <ClInclude Include="Path\VMap\BoundingIntervalHierarchy.h" />
+    <ClInclude Include="Path\VMap\IVMapManager.h" />
+    <ClInclude Include="Path\VMap\MapTree.h" />
+    <ClInclude Include="Path\VMap\ModelInstance.h" />
+    <ClInclude Include="Path\VMap\VMapDefine.h" />
+    <ClInclude Include="Path\VMap\VMapDefinitions.h" />
+    <ClInclude Include="Path\VMap\VMapFactory.h" />
+    <ClInclude Include="Path\VMap\VMapManager2.h" />
+    <ClInclude Include="Path\VMap\VMapTools.h" />
+    <ClInclude Include="Path\VMap\WorldModel.h" />
+    <ClInclude Include="Path\WDTFile.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="Profession.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Path\Tools.h" />
+    <ClInclude Include="Transport.h" />
+    <ClInclude Include="Updates\EnumFlag.h" />
+    <ClInclude Include="Updates\Position.h" />
+    <ClInclude Include="Updates\UpdateData.h" />
+    <ClInclude Include="Updates\UpdateField.h" />
+    <ClInclude Include="Updates\UpdateFields.h" />
+    <ClInclude Include="Updates\UpdateMask.h" />
+    <ClInclude Include="WeaponMaster.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

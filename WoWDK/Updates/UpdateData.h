@@ -1,0 +1,55 @@
+/*
+ * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
+ *
+ * This program is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License as published by the
+ * Free Software Foundation; either version 2 of the License, or (at your
+ * option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ * more details.
+ *
+ * You should have received a copy of the GNU General Public License along
+ * with this program. If not, see <http://www.gnu.org/licenses/>.
+ */
+
+#ifndef __UPDATEDATA_H
+#define __UPDATEDATA_H
+
+#include "Define.h"
+#include "ByteBuffer.h"
+#include <set>
+
+class WorldPacket;
+
+enum OBJECT_UPDATE_TYPE
+{
+    UPDATETYPE_VALUES               = 0,
+    UPDATETYPE_CREATE_OBJECT        = 1,
+    UPDATETYPE_CREATE_OBJECT2       = 2,
+    UPDATETYPE_OUT_OF_RANGE_OBJECTS = 3,
+};
+
+class UpdateData
+{
+    public:
+        UpdateData(uint32 map);
+        UpdateData(UpdateData&& right) : m_map(right.m_map), m_blockCount(right.m_blockCount),
+            m_data(std::move(right.m_data))
+        {
+        }
+        void AddUpdateBlock(const ByteBuffer &block);
+        bool HasData() const { return m_blockCount > 0; }
+        void Clear();
+
+    protected:
+        uint32 m_map;
+        uint32 m_blockCount;
+        ByteBuffer m_data;
+
+        UpdateData(UpdateData const& right) = delete;
+        UpdateData& operator=(UpdateData const& right) = delete;
+};
+#endif
